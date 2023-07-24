@@ -2,8 +2,8 @@ Welcome to the Znvim wiki!
 
 ## shortcut neovim
 | keybind   | Description                |
-|----------------------------------------|
-|:luafile % | (reload file without exit) |
+|-----------|----------------------------|
+|:luafile % | reload file without exit   |
 
 ### Normal mode
 | Keybind    | Description               |
@@ -62,26 +62,34 @@ shift+i - then type a new word
 Esc - to save save and apply
 
 
-### Search and Replace 
-:s/search/replace (one word will be replace) 
-:s/search/replace/g (replace word in one line) 
-:%s/search/replace (replace entire file) 
+### Search and Replace
+| Keybind    | Description               |
+|------------|---------------------------|
+| :s/search/replace | one word will be replace | 
+| :s/search/replace/g | replace word in one line |
+| :%s/search/replace | replace entire file |
 
 ### Buffer
-:bn  (move to the next buffer) 
-:bp  (go back to previous buffer) 
-:bd  (close buffer) 
-:b#  (move to the specified buffer (by number)) 
-:ls  (list all open buffers) 
-:b file_name (move to a buffer (by name)) 
+| Keybind    | Description               |
+|------------|---------------------------|
+| :bn        | move to the next buffer   |
+| :bp        | go back to previous buffer |
+| :bd        | close buffer |
+| :b#        |move to the specified buffer (by number) |
+| :ls   | list all open buffers |
+| :b file_name | move to a buffer (by name) |
 
 
 ### explore file
-:Lex (open tree file) 
-:vertical resize 30 (resize width tree file to 30%) 
-gh (hidden dotfiles) 
+| Keybind    | Description               |
+|------------|---------------------------|
+| :Lex | open tree file   |
+| :vertical resize 30     |resize width tree file to 30%  |
+| gh | hidden dotfiles |
 
 
 ### Split Screen
-ctrl + w (hjkl) (move left, right, left, right) 
-ctrl + w  + c (close split screen) 
+| Keybind    | Description               |
+|------------|---------------------------|
+| ctrl + w (hjkl) | move left, right, left, right |
+| ctrl + w  + c | close split screen |
