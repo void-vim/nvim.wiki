@@ -1,7 +1,9 @@
 Welcome to the Znvim wiki!
 
 ## shortcut neovim
-:luafile %  (reload file without exit) 
+|keybind    | Description                |
+-----------------------------------------|
+|:luafile % | (reload file without exit) |
 
 ### Normal mode
 b (move previous word) 
