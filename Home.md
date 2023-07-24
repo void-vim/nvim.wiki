@@ -1,53 +1,57 @@
 Welcome to the Znvim wiki!
 
 ## shortcut neovim
-|keybind    | Description                |
------------------------------------------|
+| keybind   | Description                |
+|----------------------------------------|
 |:luafile % | (reload file without exit) |
 
 ### Normal mode
-b (move previous word) 
-w (move next word)
-Ctrl + o (jump to old cursor) 
-Ctrl + i (jump to previous cursor) 
-``  (jump to next/previous cursor)
-
-x (delete the current character) 
-s (delete and insert mode)
-dw  (delete the current word) 
-dd  (delete the current line) 
-5dd (delete five lines) 
-d$  (delete to the end of line) 
-d0  (delete to the beginning of line) 
-diw (delete by word right) 
-dib (same as diw but in left) 
-ciw/cib (remove then insert mode) 
-dit (delete word by tag) 
-di" (delete word inside "") 
-di( (delete word inside ()) 
-Shift+D (remove rest of cursor line)
-
-o (break line then insert mode) 
-O (up line then inserts mode)
-
-Shift+A (insert mode in end of line) 
-Shift+I (insert mode in start of line) 
-a (insert mode in right) 
-i (insert mode in left) 
-
-u (undo) 
-Ctrl + r (redo) 
+| Keybind    | Description               |
+|------------|---------------------------|
+| b          | move previous word        |
+| w          | move next word            |
+| Ctrl + o   | jump to old cursor        |
+| Ctrl + i   | jump to previous cursor   |
+| ``         | jump next/previous cursor |
+|            |                           |
+| x          | delete current character  |
+| s          | delete and insert mode    |
+| dw         | delete the current word   |
+| dd         | delete the current line   |
+| 5dd        | delete five lines         |
+| d$         | delete to the end of line |
+| d0         | delete beginning of line  |
+| diw        | delete right word         |
+| dib        | delete left word          |
+| ciw/cib    | delete then insert mode   |
+| dit        | delete word by tag        |
+| di"        | delete word inside ""     |
+| di(        | delete word inside ()     |
+| Shift+D    | delete rest of line       |
+|            |                           |
+| o          | break down line           |
+| O          | break up line             |
+|            |                           |
+| Shift+A    | insert mode end of line   |
+| Shift+I    | insert mode start of line |
+| a          | insert mode in right      |
+| i          | insert mode in left       |
+|            |                           |
+| u          | undo                      |
+| Ctrl + r   | redo                      |
 
 
 ### Visual Mode
-yy (copy entire line) 
-3yy (copy 3 line) 
-p (paste the text after the cursor) 
-u (change the market text to lowercase) 
-U (change the market text to uppercase) 
-Shift+V (select 1 line) 
-ctrl + > (add tab to right) 
-gv (reselect previous select) 
+| Keybind    | Description               |
+|------------|---------------------------|
+| yy         | copy entire line          |
+| 3yy        | copy 3 line               |
+| p          | paste the text after the cursor |
+| u          | change the market text to lowercase |
+| U          | change the market text to uppercase |
+| Shift+V    | select 1 line             |
+| ctrl + >   | add tab to right          |
+| gv         | reselect previous select  | 
 
 
 #### select and change multi word
